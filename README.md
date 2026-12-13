@@ -13,8 +13,8 @@ WSL2 Ubuntu 24.04 lab. Preference order for AI workloads: **k3s first, Docker as
     ├── monitoring/     ns: monitoring
     ├── logging/        ns: logging
     ├── ray/            ns: ray
-    ├── ollama/         ns: ai (planned)
-    └── open-webui/     ns: ai (planned)
+    ├── ollama/         ns: ai
+    └── open-webui/     ns: ai
 ```
 
 Start with `docs/architecture.md`.

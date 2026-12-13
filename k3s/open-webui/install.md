@@ -1,12 +1,11 @@
-# Open WebUI on k3s (preferred)
+# Open WebUI on k3s (deployed)
 
-Planned deployment in namespace `ai`, pointing at the in-cluster Ollama service. Fallback: `../../docker/open-webui/install.md`.
+Namespace `ai`, data on a 5Gi PVC, talks to the in-cluster Ollama service, exposed at `http://webui.aiops.lab` through ingress-nginx.
+Fallback: `../../docker/open-webui/install.md`.
 
 ```bash
-helm repo add open-webui https://helm.openwebui.com/
-helm upgrade --install open-webui open-webui/open-webui -n ai \
-  --set ollama.enabled=false \
-  --set ollamaUrls[0]=http://ollama.ai.svc.cluster.local:11434
+kubectl apply -f k3s/open-webui/open-webui.yaml
+kubectl -n ai get pods,ingress
 ```
 
-Expose via an ingress host such as `webui.aiops.lab`.
+Add `172.30.247.70 webui.aiops.lab` to the WSL and Windows hosts files (see `../../host/wsl/wsl-hostsfile-fix.md`).
