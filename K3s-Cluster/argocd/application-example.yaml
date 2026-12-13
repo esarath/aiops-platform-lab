@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/esarath/aiops-platform-lab.git
     targetRevision: main
-    path: ingress
+    path: K3s-Cluster/ingress
   destination:
     server: https://kubernetes.default.svc
     namespace: default

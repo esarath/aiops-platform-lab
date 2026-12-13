@@ -6,7 +6,7 @@
 - [Loki datasource](../troubleshooting/loki-datasource.md)
 - [WSL hosts file](../troubleshooting/wsl-hostsfile-fix.md)
 - [Logging](../logging/troubleshooting.md)
-- [AI connectivity](../ai/connectivity-fixes.md)
+- [AI connectivity](../../Docker/Open-WebUI/connectivity-fixes.md)
 
 Quick health check:
 

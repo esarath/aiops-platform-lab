@@ -1,5 +1,13 @@
 # aiops-platform-lab
 
-Single-node k3s AIOps lab on WSL2: ArgoCD (GitOps), Prometheus/Grafana, Loki/Promtail, Ray (KubeRay), and Ollama + Open WebUI.
+WSL2 Ubuntu 24.04
 
-See `docs/architecture.md` to start.
+```
+├── Docker
+│   ├── Ollama
+│   └── Open-WebUI
+└── K3s-Cluster
+    ├── docs  ingress  argocd  monitoring  logging  ray  troubleshooting
+```
+
+Start with `K3s-Cluster/docs/architecture.md`.
