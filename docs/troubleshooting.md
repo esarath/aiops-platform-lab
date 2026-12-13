@@ -2,6 +2,8 @@
 
 - [Ingress issues](../k3s/ingress-nginx/troubleshooting.md)
 - [Docker runtime (runc missing)](../k3s/cluster/docker-runtime-fix.md)
+- [k3s install](../k3s/cluster/k3s-install.md)
+- [Startup checklist](startup-checklist.md)
 - [ApplicationSet controller](../k3s/argocd/applicationset-fix.md)
 - [Loki datasource](../k3s/logging/loki-datasource.md)
 - [WSL hosts file](../host/wsl/wsl-hostsfile-fix.md)

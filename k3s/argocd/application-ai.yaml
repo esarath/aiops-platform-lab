@@ -1,0 +1,25 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: ai-ollama-webui
+  namespace: argocd
+spec:
+  project: default
+  sources:
+    - repoURL: https://github.com/esarath/aiops-platform-lab.git
+      targetRevision: main
+      path: k3s/ollama
+      directory:
+        exclude: "model-pull-job.yaml"
+    - repoURL: https://github.com/esarath/aiops-platform-lab.git
+      targetRevision: main
+      path: k3s/open-webui
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: ai
+  syncPolicy:
+    automated:
+      prune: false
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

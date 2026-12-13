@@ -2,7 +2,7 @@
 
 ```bash
 helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
-helm upgrade --install monitoring prometheus-community/kube-prometheus-stack -n monitoring --create-namespace
+helm upgrade --install monitoring prometheus-community/kube-prometheus-stack -n monitoring --create-namespace --version 96.2.1 --set prometheus-node-exporter.enabled=false
 kubectl -n monitoring get pods
 ```
 
