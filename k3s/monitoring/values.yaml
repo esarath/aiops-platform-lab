@@ -1,0 +1,10 @@
+nodeExporter:
+  enabled: false # node-exporter cannot start on WSL2 (host mounts), disable to keep pods healthy
+
+grafana:
+  additionalDataSources:
+    - name: Loki
+      type: loki
+      uid: loki
+      access: proxy
+      url: http://loki.logging.svc.cluster.local:3100

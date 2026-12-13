@@ -8,7 +8,7 @@ WSL2 Ubuntu 24.04 (disk `D:\WSL\Ubuntu`) running single-node k3s. **Everything r
 ├── docker/          fallback only (ollama, open-webui)
 └── k3s/
     ├── cluster/        k3s install, runtime (runc/containerd) fix
-    ├── helm-releases.md  chart versions and install commands
+    ├── helm-releases.md, live-inventory.md  chart versions, live snapshot
     ├── ingress-nginx/  ingress manifests (*.aiops.lab)
     ├── argocd/         ns: argocd
     ├── monitoring/     ns: monitoring
