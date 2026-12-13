@@ -1,13 +1,20 @@
 # aiops-platform-lab
 
-WSL2 Ubuntu 24.04
+WSL2 Ubuntu 24.04 lab. Preference order for AI workloads: **k3s first, Docker as fallback**.
 
 ```
-├── Docker
-│   ├── Ollama
-│   └── Open-WebUI
-└── K3s-Cluster
-    ├── docs  ingress  argocd  monitoring  logging  ray  troubleshooting
+├── docs/            architecture, troubleshooting index, lessons learned, screenshots
+├── host/wsl/        WSL hosts-file fix
+├── docker/          fallback: ollama, open-webui
+└── k3s/
+    ├── cluster/        runtime fix
+    ├── ingress-nginx/  ingress manifests (*.aiops.lab)
+    ├── argocd/         ns: argocd
+    ├── monitoring/     ns: monitoring
+    ├── logging/        ns: logging
+    ├── ray/            ns: ray
+    ├── ollama/         ns: ai (planned)
+    └── open-webui/     ns: ai (planned)
 ```
 
-Start with `K3s-Cluster/docs/architecture.md`.
+Start with `docs/architecture.md`.
